@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #bae6fd 100%);
+    --foreground: 15 23 42; /* slate-900 */
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+    --popover: 255 255 255;
+    --popover-foreground: 15 23 42;
+    --primary: 59 130 246; /* blue-500 */
+    --primary-foreground: 248 250 252; /* slate-50 */
+    --secondary: 219 234 254; /* blue-100 */
+    --secondary-foreground: 30 58 138; /* blue-900 */
+    --muted: 241 245 249; /* slate-100 */
+    --muted-foreground: 100 116 139; /* slate-500 */
+    --accent: 147 197 253; /* blue-300 */
+    --accent-foreground: 30 58 138; /* blue-900 */
+    --destructive: 239 68 68; /* red-500 */
+    --destructive-foreground: 248 250 252;
+    --border: 191 219 254; /* blue-200 */
+    --input: 248 250 252; /* slate-50 */
+    --ring: 59 130 246; /* blue-500 */
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply text-foreground;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #bae6fd 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+/* Enhanced Collab dApp styles */
+.collab-card {
+  @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-lg border border-blue-200/50 p-6;
+  background: linear-gradient(145deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.9) 100%);
+}
+
+.collab-nav {
+  @apply bg-white/80 backdrop-blur-md border-b border-blue-200/60 px-6 py-4 rounded-t-xl;
+  background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(219,234,254,0.8) 100%);
+}
+
+.collab-nav-item {
+  @apply px-6 py-3 rounded-lg text-sm font-medium transition-all duration-200 border border-transparent;
+}
+
+.collab-nav-item.active {
+  @apply bg-gradient-to-r from-blue-500 to-blue-600 text-white shadow-lg shadow-blue-500/25 border-blue-400;
+}
+
+.collab-nav-item.inactive {
+  @apply text-slate-600 hover:text-blue-700 hover:bg-blue-50/70 hover:shadow-md hover:border-blue-200;
+}
+
+.collab-form-group {
+  @apply space-y-2;
+}
+
+.collab-input {
+  @apply w-full px-4 py-3 border border-blue-200 rounded-lg bg-white/70 backdrop-blur-sm text-sm placeholder-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all;
+}
+
+.collab-button {
+  @apply px-6 py-3 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg text-sm font-medium hover:from-blue-600 hover:to-blue-700 disabled:from-slate-300 disabled:to-slate-400 disabled:cursor-not-allowed shadow-lg shadow-blue-500/25 transition-all duration-200 border border-blue-400;
+}
+
+.collab-button-secondary {
+  @apply px-6 py-3 bg-white/80 backdrop-blur-sm text-blue-700 rounded-lg text-sm font-medium hover:bg-blue-50 border border-blue-200 hover:border-blue-300 hover:shadow-md transition-all duration-200;
+}
+
+.collab-table {
+  @apply w-full border-collapse bg-white/90 backdrop-blur-sm rounded-lg overflow-hidden border border-blue-200/50 shadow-lg;
+}
+
+.collab-table th {
+  @apply bg-gradient-to-r from-blue-50 to-blue-100/80 px-4 py-4 text-left text-sm font-semibold text-blue-900 border-b border-blue-200;
+}
+
+.collab-table td {
+  @apply px-4 py-3 text-sm border-b border-blue-100/50;
+}
+
+.collab-success {
+  @apply bg-gradient-to-r from-emerald-50 to-green-50 border border-emerald-200 text-emerald-800 px-4 py-3 rounded-lg shadow-sm;
+}
+
+.collab-error {
+  @apply bg-gradient-to-r from-red-50 to-rose-50 border border-red-200 text-red-800 px-4 py-3 rounded-lg shadow-sm;
+}
+
+.collab-info {
+  @apply bg-gradient-to-r from-blue-50 to-sky-50 border border-blue-200 text-blue-800 px-4 py-3 rounded-lg shadow-sm;
+}
+
+.collab-warning {
+  @apply bg-gradient-to-r from-amber-50 to-yellow-50 border border-amber-200 text-amber-800 px-4 py-3 rounded-lg shadow-sm;
+}
+
+/* Wallet connection styles */
+.wallet-container {
+  @apply mb-6 p-6 bg-white/90 backdrop-blur-sm rounded-xl border border-blue-200/50 shadow-lg;
+  background: linear-gradient(145deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.9) 100%);
+}
+
+.wallet-info {
+  @apply mt-4 p-4 bg-gradient-to-r from-blue-50/80 to-sky-50/80 backdrop-blur-sm rounded-lg text-sm border border-blue-200/50;
+}
+
+/* Improve text visibility */
+.wallet-description {
+  @apply text-slate-700 font-medium;
+}
+
+.tab-description {
+  @apply text-slate-600;
+}
+
+/* Logo styles */
+.collab-logo {
+  @apply w-8 h-8 mr-3 drop-shadow-sm;
+}
+
+.collab-title {
+  @apply bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800 bg-clip-text text-transparent font-bold;
+}
